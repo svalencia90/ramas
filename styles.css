@@ -1,0 +1,16 @@
+footer {
+    background-color: #2BB6A3;
+    color: white;
+    text-align: left;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer p{
+    margin: 5px;
+}
+
